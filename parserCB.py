@@ -23,7 +23,7 @@ def init_webdriver(): #создаем webdriver для того что бы эм
     return driver
 
 
-def scrolldown(driver, deep): #прокручиваем странницу вниз что бы прогрузить странницу
+def scrolldown(driver, deep): #прокручиваем страницу вниз что бы прогрузить страницу
     for _ in range(deep):
         driver.execute_script('window.scrollBy(0, 50)')
         time.sleep(0.001) 
@@ -70,7 +70,7 @@ def titlee(): #парсим основные ветки из которых бу
     return titls_price
 
 
-#input("1") -- тестовая комманда что бы проверить парсер
+
 
 
 
